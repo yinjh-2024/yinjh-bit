@@ -1,0 +1,16 @@
+title: "Prof. [Your Name]"
+description: "Associate Professor, Department of Aerospace Engineering, [University Name]"
+author: "[Your Name]"
+email: "yourname@university.edu"
+url: "https://yinjh-2024.github.io"
+baseurl: "/yinjh-bit"
+
+markdown: kramdown
+permalink: pretty
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - demo/
+  - docs/
+  - README.md
