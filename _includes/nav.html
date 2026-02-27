@@ -1,14 +1,14 @@
-<nav>
+<nav aria-label="Primary navigation">
   <div class="nav-inner">
     <a class="nav-brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
     <ul class="nav-links">
       <li><a href="{{ '/' | relative_url }}"{% if page.url == '/' %} class="active"{% endif %}>About</a></li>
-      <li><a href="{{ '/research/' | relative_url }}"{% if page.url contains 'research' %} class="active"{% endif %}>Research</a></li>
-      <li><a href="{{ '/publications/' | relative_url }}"{% if page.url contains 'publications' %} class="active"{% endif %}>Publications</a></li>
-      <li><a href="{{ '/people/' | relative_url }}"{% if page.url contains 'people' %} class="active"{% endif %}>People</a></li>
-      <li><a href="{{ '/teaching/' | relative_url }}"{% if page.url contains 'teaching' %} class="active"{% endif %}>Teaching</a></li>
-      <li><a href="{{ '/join/' | relative_url }}"{% if page.url contains 'join' %} class="active"{% endif %}>Join Us</a></li>
-      <li><a href="{{ '/contact/' | relative_url }}"{% if page.url contains 'contact' %} class="active"{% endif %}>Contact</a></li>
+      <li><a href="{{ '/research/' | relative_url }}"{% if page.url contains '/research/' %} class="active"{% endif %}>Research</a></li>
+      <li><a href="{{ '/publications/' | relative_url }}"{% if page.url contains '/publications/' %} class="active"{% endif %}>Publications</a></li>
+      <li><a href="{{ '/people/' | relative_url }}"{% if page.url contains '/people/' %} class="active"{% endif %}>People</a></li>
+      <li><a href="{{ '/teaching/' | relative_url }}"{% if page.url contains '/teaching/' %} class="active"{% endif %}>Teaching</a></li>
+      <li><a href="{{ '/join/' | relative_url }}"{% if page.url contains '/join/' %} class="active"{% endif %}>Join Us</a></li>
+      <li><a href="{{ '/contact/' | relative_url }}"{% if page.url contains '/contact/' %} class="active"{% endif %}>Contact</a></li>
     </ul>
   </div>
 </nav>
