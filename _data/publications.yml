@@ -1,0 +1,23 @@
+journal:
+  - title: "Title of Journal Paper One: A Study in Aerospace Systems"
+    authors: "Author A, **Your Name**, Author B"
+    venue: "Journal of Aerospace Engineering"
+    year: 2025
+  - title: "Title of Journal Paper Two: Control Systems for UAVs"
+    authors: "**Your Name**, Author C, Author D"
+    venue: "AIAA Journal"
+    year: 2024
+  - title: "Title of Journal Paper Three: Fault Detection in Aerospace"
+    authors: "Author E, Author F, **Your Name**"
+    venue: "IEEE Transactions on Aerospace and Electronic Systems"
+    year: 2024
+
+conference:
+  - title: "Title of Conference Paper One: Autonomous Navigation Systems"
+    authors: "**Your Name**, Author G, Author H"
+    venue: "AIAA SciTech Forum"
+    year: 2025
+  - title: "Title of Conference Paper Two: Structural Health Monitoring"
+    authors: "Author I, **Your Name**, Author J"
+    venue: "IEEE Aerospace Conference"
+    year: 2024

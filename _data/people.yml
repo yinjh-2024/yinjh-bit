@@ -1,0 +1,29 @@
+phd:
+  - name: "Student Name"
+    photo: ""
+  - name: "Student Name"
+    photo: ""
+  - name: "Student Name"
+    photo: ""
+
+masters:
+  - name: "Student Name"
+    photo: ""
+  - name: "Student Name"
+    photo: ""
+
+undergrad:
+  - name: "Student Name"
+    photo: ""
+  - name: "Student Name"
+    photo: ""
+
+alumni:
+  - name: "Alumni Name"
+    photo: ""
+    degree: "PhD"
+    now: "[Organization]"
+  - name: "Alumni Name"
+    photo: ""
+    degree: "Master's"
+    now: "[Organization]"
