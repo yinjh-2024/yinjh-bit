@@ -11,7 +11,7 @@ permalink: /publications/
   {% for pub in site.data.publications.journal %}
   <li class="pub-item">
     <div class="pub-title">{{ pub.title }}</div>
-    <div class="pub-authors">{{ pub.authors | markdownify | remove: '<p>' | remove: '</p>' }}</div>
+    <div class="pub-authors">{{ pub.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}</div>
     <div><span class="pub-venue">{{ pub.venue }}</span> &middot; <span class="pub-year">{{ pub.year }}</span></div>
   </li>
   {% endfor %}
@@ -22,7 +22,7 @@ permalink: /publications/
   {% for pub in site.data.publications.conference %}
   <li class="pub-item">
     <div class="pub-title">{{ pub.title }}</div>
-    <div class="pub-authors">{{ pub.authors | markdownify | remove: '<p>' | remove: '</p>' }}</div>
+    <div class="pub-authors">{{ pub.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}</div>
     <div><span class="pub-venue">{{ pub.venue }}</span> &middot; <span class="pub-year">{{ pub.year }}</span></div>
   </li>
   {% endfor %}

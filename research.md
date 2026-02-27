@@ -10,7 +10,7 @@ permalink: /research/
   {% for project in site.data.research %}
   <div class="card">
     <div class="card-img">
-      {% if project.image != "" %}
+      {% if project.image and project.image != "" %}
         <img src="{{ project.image | relative_url }}" alt="{{ project.title }}"/>
       {% else %}
         Image Placeholder
