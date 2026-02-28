@@ -21,3 +21,17 @@ permalink: /research/
   </div>
   {% endfor %}
 </div>
+
+<p class="team-group-label" style="margin-top: 2.5rem;">Funding</p>
+<ul class="pub-list">
+  {% for grant in site.data.funding %}
+  <li class="pub-item">
+    <div class="pub-title">{{ grant.title }}</div>
+    <div>
+      <span class="pub-venue">{{ grant.agency }}</span> &middot;
+      <span class="pub-year">{{ grant.role }}</span> &middot;
+      <span class="pub-year">{{ grant.amount }}</span>
+    </div>
+  </li>
+  {% endfor %}
+</ul>

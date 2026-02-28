@@ -1,9 +1,19 @@
-- code: "AE 101"
-  name: "Introduction to Aerospace Engineering"
-  term: "Spring 2026"
-- code: "AE 305"
-  name: "Flight Dynamics and Control"
-  term: "Fall 2025"
-- code: "AE 512"
-  name: "Advanced Topics in [Research Area]"
-  term: "Spring 2025"
+- name: "Artificial Intelligence and Machine Learning"
+  term: "Spring 2024"
+  institution: "Wuhan University of Technology"
+
+- name: "Technologies in Unmanned Ground Vehicle"
+  term: "Fall 2023"
+  institution: "Wuhan University of Technology"
+
+- name: "Technologies in Intelligent Transportation Systems"
+  term: "Summer 2023"
+  institution: "Wuhan University of Technology"
+
+- name: "ME 32501 (Lab Instructor)"
+  term: "2020–2021"
+  institution: "Purdue University"
+
+- name: "CE 4729 (Teaching Assistant)"
+  term: "Fall 2018"
+  institution: "Purdue University"

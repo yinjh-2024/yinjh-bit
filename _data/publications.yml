@@ -1,23 +1,190 @@
 journal:
-  - title: "Title of Journal Paper One: A Study in Aerospace Systems"
-    authors: "Author A, **Your Name**, Author B"
-    venue: "Journal of Aerospace Engineering"
+  - title: "Safe and Robust Terrain Vehicle Navigation Based on Risk-Aware Path-Planning and Control"
+    authors: "C Hu, Z Wang, Z Wang, Y Niu, H Taghavifar, **J Yin**, Y Qin"
+    venue: "IEEE Transactions on Intelligent Vehicles"
+    year: 2026
+
+  - title: "Automatic Lane Change Integrating Human Driving Experience Through a Two-Level Decision-Making Approach"
+    authors: "Y He, L Jia, B Cao, L Yan, J Gao, **J Yin**"
+    venue: "IEEE Intelligent Transportation Systems Magazine"
     year: 2025
-  - title: "Title of Journal Paper Two: Control Systems for UAVs"
-    authors: "**Your Name**, Author C, Author D"
-    venue: "AIAA Journal"
-    year: 2024
-  - title: "Title of Journal Paper Three: Fault Detection in Aerospace"
-    authors: "Author E, Author F, **Your Name**"
-    venue: "IEEE Transactions on Aerospace and Electronic Systems"
+
+  - title: "Multi-scenario driving style research based on driving behavior pattern extraction"
+    authors: "Y He, Y Hu, J Li, K Sun, **J Yin**"
+    venue: "Accident Analysis & Prevention"
+    year: 2025
+
+  - title: "A comprehensive multi-source uncertainty quantification method for RANS-CFD based on sparse multi-task deep active learning"
+    authors: "FF Xiong, B Wang, C Li, **J Yin**, H Wang"
+    venue: "Aerospace Science and Technology"
+    year: 2025
+
+  - title: "Double deep q-networks based game-theoretic equilibrium control of automated vehicles at autonomous intersection"
+    authors: "H Hu, D Chu, **J Yin**, L Lu"
+    venue: "Automotive Innovation"
     year: 2024
 
-conference:
-  - title: "Title of Conference Paper One: Autonomous Navigation Systems"
-    authors: "**Your Name**, Author G, Author H"
-    venue: "AIAA SciTech Forum"
-    year: 2025
-  - title: "Title of Conference Paper Two: Structural Health Monitoring"
-    authors: "Author I, **Your Name**, Author J"
-    venue: "IEEE Aerospace Conference"
+  - title: "Low-rank optimal transport for robust domain adaptation"
+    authors: "B Xu, **J Yin**, C Lian, Y Su, Z Zeng"
+    venue: "IEEE/CAA Journal of Automatica Sinica"
     year: 2024
+
+  - title: "Uncertainty quantification with mixed data by hybrid convolutional neural network for additive manufacturing"
+    authors: "**J Yin**, Z Hu, X Du"
+    venue: "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part B"
+    year: 2024
+
+  - title: "Distributed model predictive control for heterogeneous platoon with leading human-driven vehicle acceleration prediction"
+    authors: "J Yang, D Chu, **J Yin**, D Pi, J Wang, L Lu"
+    venue: "IEEE Transactions on Intelligent Transportation Systems"
+    year: 2023
+
+  - title: "Efficient reliability-based path planning of off-road autonomous ground vehicles through the coupling of surrogate modeling and RRT"
+    authors: "**J Yin**, Z Hu, ZP Mourelatos, D Gorsich, A Singh, S Tau"
+    venue: "IEEE Transactions on Intelligent Transportation Systems"
+    year: 2023
+
+  - title: "Reliable global path planning of off-road autonomous ground vehicles under uncertain terrain conditions"
+    authors: "**J Yin**, L Li, ZP Mourelatos, Y Liu, D Gorsich, A Singh, S Tau, Z Hu"
+    venue: "IEEE Transactions on Intelligent Vehicles"
+    year: 2023
+
+  - title: "Active learning with generalized sliced inverse regression for high-dimensional reliability analysis"
+    authors: "**J Yin**, X Du"
+    venue: "Structural Safety"
+    year: 2022
+
+  - title: "Distributed stochastic model predictive control with Taguchi's robustness for vehicle platooning"
+    authors: "**J Yin**, D Shen, X Du, L Li"
+    venue: "IEEE Transactions on Intelligent Transportation Systems"
+    year: 2022
+
+  - title: "High-dimensional reliability method accounting for important and unimportant input variables"
+    authors: "**J Yin**, X Du"
+    venue: "Journal of Mechanical Design"
+    year: 2022
+
+  - title: "A safety factor method for reliability-based component design"
+    authors: "**J Yin**, X Du"
+    venue: "Journal of Mechanical Design"
+    year: 2021
+
+conference:
+  - title: "Modeling of Longitudinal and Lateral Dynamics for Autonomous Vehicles by Physics-Informed Neural Networks"
+    authors: "F Peng, B Xu, Y He, **J Yin**"
+    venue: "International Design Engineering Technical Conferences (IDETC)"
+    year: 2025
+
+  - title: "Vehicle State Estimation Based on Sparse Identification of Nonlinear Dynamics and Extended Kalman Filter"
+    authors: "X Lin, Y Tao, **J Yin**"
+    venue: "8th International Conference on Transportation Information and Safety (ICTIS)"
+    year: 2025
+
+  - title: "Reliability-Based Global Path Planning under Uncertainty for Off-Road Autonomous Ground Vehicles"
+    authors: "**J Yin**"
+    venue: "IEEE Intelligent Vehicles Symposium (IV)"
+    year: 2024
+
+  - title: "Motion planning integrated with vehicle-terrain interactions for off-road autonomous ground vehicles"
+    authors: "**J Yin**, X Zhan, T Ji, B Xu, Y He, D Zhang, L Li"
+    venue: "IEEE 27th International Conference on Intelligent Transportation Systems (ITSC)"
+    year: 2024
+
+  - title: "Integration of Partially Prior Physics and Data for Longitudinal Vehicle Dynamics Restoration"
+    authors: "Y Wang, B Xu, D Chu, N Ding, **J Yin**"
+    venue: "CICTP 2024"
+    year: 2024
+
+  - title: "Consensus Control with Incomplete Vehicle Information for Virtual Platoons at Autonomous Intersections"
+    authors: "H Hu, D Chu, L Lu, **J Yin**"
+    venue: "Transportation Research Board 103rd Annual Meeting"
+    year: 2024
+
+  - title: "An Efficient Surrogate Modeling Method for Reliability-Based Global Path Planning of Off-Road Autonomous Ground Vehicles"
+    authors: "**J Yin**, Z Hu, ZP Mourelatos, D Gorsich, A Singh, S Tau"
+    venue: "International Design Engineering Technical Conferences (IDETC)"
+    year: 2023
+
+  - title: "Multi-lane multi-platoon control with collision avoidance"
+    authors: "C Zhao, D Chu, **J Yin**, B Xu, L Lu"
+    venue: "IFAC-PapersOnLine"
+    year: 2023
+
+  - title: "A 3-D Kinetic-Based Discrete Dynamic System and its Surrogate Models by Machine Learning"
+    authors: "H Yu, X Zhang, **J Yin**, J McDonough, X Du"
+    venue: "Bulletin of the American Physical Society"
+    year: 2022
+
+  - title: "Uncertainty quantification by convolutional neural network Gaussian process regression with image and numerical data"
+    authors: "**J Yin**, X Du"
+    venue: "AIAA SciTech Forum"
+    year: 2022
+
+  - title: "Uncertainty quantification of physics-based label-free deep learning and probabilistic prediction of extreme events"
+    authors: "H Li, **J Yin**, X Du"
+    venue: "International Design Engineering Technical Conferences (IDETC)"
+    year: 2022
+
+  - title: "Label free uncertainty quantification"
+    authors: "H Li, **J Yin**, X Du"
+    venue: "AIAA SciTech Forum"
+    year: 2022
+
+  - title: "Teaching Machine Learning for Analysis and Design to Mechanical Engineering Students"
+    authors: "X Du, **J Yin**"
+    venue: "International Design Engineering Technical Conferences (IDETC)"
+    year: 2022
+
+  - title: "Distributed nonlinear model predictive control for heterogeneous vehicle platoons under uncertainty"
+    authors: "D Shen, **J Yin**, X Du, L Li"
+    venue: "IEEE International Intelligent Transportation Systems Conference (ITSC)"
+    year: 2021
+
+  - title: "A Practical safety factor method for reliability-based component design"
+    authors: "**J Yin**, X Du"
+    venue: "International Design Engineering Technical Conferences (IDETC)"
+    year: 2020
+
+  - title: "Suction Measurement in Freezing Process Using High-Suction Tensiometer"
+    authors: "**J Yin**, X Zhang"
+    venue: "Geo-Congress 2020"
+    year: 2020
+
+thesis:
+  - title: "Efficient Uncertainty Quantification with High Dimensionality"
+    authors: "**J Yin**"
+    venue: "Purdue University Graduate School"
+    year: 2022
+
+talks:
+  - title: "Uncertainty Quantification by Convolutional Neural Network Gaussian Process Regression with Image and Numerical Data"
+    venue: "AIAA SciTech 2022 Forum"
+    location: "Virtual"
+    year: 2022
+
+  - title: "Distributed Nonlinear Model Predictive Control for Heterogeneous Vehicle Platoons under Uncertainty"
+    venue: "IEEE International Intelligent Transportation Systems Conference (ITSC)"
+    location: "Indianapolis, IN, USA"
+    year: 2021
+
+  - title: "High-Dimensional Reliability Method Accounting for Important and Unimportant Input Variables"
+    venue: "ASME International Design Engineering Technical Conferences (IDETC-CIE)"
+    location: "Virtual"
+    year: 2021
+
+  - title: "A Practical Safety Factor Method for Reliability-Based Component Design"
+    venue: "ASME International Design Engineering Technical Conferences (IDETC-CIE)"
+    location: "Virtual"
+    year: 2020
+
+preprint:
+  - title: "MPNet: Multiscale Compensated Probabilistic Adaptive Style Transfer Network for Underwater Image Enhancement"
+    authors: "S Wang, **J Yin**, B Xu"
+
+  - title: "Bi-Level Feature Selection Network for Fine-Grained Sketch-Based Image Retrieval"
+    authors: "B Xu, Y Zhang, C Lian, **J Yin**, J Luo, Z Zeng"
+    venue: "Available at SSRN 5352868"
+
+  - title: "Sample Weighted Gradient Regularization for Source-Free Domain Adaptation"
+    authors: "Y Long, B Xu, Q Zhang, **J Yin**, Z Zeng"
+    venue: "Available at SSRN 4939872"

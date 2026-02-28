@@ -9,9 +9,8 @@ permalink: /teaching/
 <ul class="course-list">
   {% for course in site.data.courses %}
   <li class="course-item">
-    <span class="course-code">{{ course.code }}</span>
     <span class="course-name">{{ course.name }}</span>
-    <span class="course-term">{{ course.term }}</span>
+    <span class="course-term">{{ course.term }}{% if course.institution %} &middot; {{ course.institution }}{% endif %}</span>
   </li>
   {% endfor %}
 </ul>
