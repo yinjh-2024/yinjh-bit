@@ -48,14 +48,25 @@ nav {
   color: var(--text);
   font-size: 0.88rem;
   font-weight: 500;
-  transition: color 0.2s;
   padding-bottom: 2px;
+  position: relative;
+}
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--blue);
+  transition: width 0.2s ease;
 }
 .nav-links a:hover { color: var(--blue); }
+.nav-links a:hover::after,
+.nav-links a.active::after { width: 100%; }
 .nav-links a.active {
   color: var(--navy);
   font-weight: 700;
-  border-bottom: 2px solid var(--blue);
 }
 nav.scrolled {
   box-shadow: 0 2px 12px rgba(0,0,0,0.08);
