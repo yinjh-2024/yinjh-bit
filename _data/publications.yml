@@ -61,6 +61,7 @@ journal:
     authors: "**J Yin**, X Du"
     venue: "Structural Safety"
     year: 2022
+    url: "https://www.sciencedirect.com/science/article/abs/pii/S0167473021000746"
 
   - title: "Distributed stochastic model predictive control with Taguchi's robustness for vehicle platooning"
     authors: "**J Yin**, D Shen, X Du, L Li"
