@@ -286,6 +286,9 @@ body {
   font-size: 0.88rem;
 }
 .news-date { color: var(--blue); font-weight: 600; white-space: nowrap; min-width: 90px; }
+.news-archive-link { margin-top: 1rem; font-size: 0.88rem; }
+.news-archive-link a { color: var(--blue); text-decoration: none; font-weight: 600; }
+.news-archive-link a:hover { text-decoration: underline; }
 
 /* ── RESEARCH ── */
 .cards {

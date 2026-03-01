@@ -77,12 +77,15 @@ title: About
 
     <div class="news-block">
       <h3>Recent News</h3>
-      {% for item in site.data.news %}
+      {% for item in site.data.news limit:5 %}
       <div class="news-item">
         <span class="news-date">{{ item.date }}</span>
         <span>{{ item.text }}</span>
       </div>
       {% endfor %}
+      {% if site.data.news.size > 5 %}
+      <p class="news-archive-link"><a href="{{ '/news/' | relative_url }}">View all news &rarr;</a></p>
+      {% endif %}
     </div>
 
   </div>
