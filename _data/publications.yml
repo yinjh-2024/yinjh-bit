@@ -13,6 +13,7 @@ journal:
     authors: "Y He, Y Hu, J Li, K Sun, **J Yin**"
     venue: "Accident Analysis & Prevention"
     year: 2025
+    url: "https://doi.org/10.1016/j.aap.2025.107963"
 
   - title: "A comprehensive multi-source uncertainty quantification method for RANS-CFD based on sparse multi-task deep active learning"
     authors: "FF Xiong, B Wang, C Li, **J Yin**, H Wang"
@@ -23,11 +24,13 @@ journal:
     authors: "H Hu, D Chu, **J Yin**, L Lu"
     venue: "Automotive Innovation"
     year: 2024
+    url: "https://doi.org/10.1007/s42154-023-00281-w"
 
   - title: "Low-rank optimal transport for robust domain adaptation"
     authors: "B Xu, **J Yin**, C Lian, Y Su, Z Zeng"
     venue: "IEEE/CAA Journal of Automatica Sinica"
     year: 2024
+    url: "https://doi.org/10.1109/JAS.2024.124344"
 
   - title: "Uncertainty quantification with mixed data by hybrid convolutional neural network for additive manufacturing"
     authors: "**J Yin**, Z Hu, X Du"
@@ -38,16 +41,19 @@ journal:
     authors: "J Yang, D Chu, **J Yin**, D Pi, J Wang, L Lu"
     venue: "IEEE Transactions on Intelligent Transportation Systems"
     year: 2023
+    url: "https://doi.org/10.1109/TITS.2023.3330941"
 
   - title: "Efficient reliability-based path planning of off-road autonomous ground vehicles through the coupling of surrogate modeling and RRT"
     authors: "**J Yin**, Z Hu, ZP Mourelatos, D Gorsich, A Singh, S Tau"
     venue: "IEEE Transactions on Intelligent Transportation Systems"
     year: 2023
+    url: "https://doi.org/10.1109/TITS.2023.3296651"
 
   - title: "Reliable global path planning of off-road autonomous ground vehicles under uncertain terrain conditions"
     authors: "**J Yin**, L Li, ZP Mourelatos, Y Liu, D Gorsich, A Singh, S Tau, Z Hu"
     venue: "IEEE Transactions on Intelligent Vehicles"
     year: 2023
+    url: "https://doi.org/10.1109/TIV.2023.3317833"
 
   - title: "Active learning with generalized sliced inverse regression for high-dimensional reliability analysis"
     authors: "**J Yin**, X Du"
@@ -58,16 +64,19 @@ journal:
     authors: "**J Yin**, D Shen, X Du, L Li"
     venue: "IEEE Transactions on Intelligent Transportation Systems"
     year: 2022
+    url: "https://doi.org/10.1109/TITS.2022.3146715"
 
   - title: "High-dimensional reliability method accounting for important and unimportant input variables"
     authors: "**J Yin**, X Du"
     venue: "Journal of Mechanical Design"
     year: 2022
+    url: "https://doi.org/10.1115/1.4051982"
 
   - title: "A safety factor method for reliability-based component design"
     authors: "**J Yin**, X Du"
     venue: "Journal of Mechanical Design"
     year: 2021
+    url: "https://doi.org/10.1115/1.4049881"
 
 conference:
   - title: "Modeling of Longitudinal and Lateral Dynamics for Autonomous Vehicles by Physics-Informed Neural Networks"
@@ -119,6 +128,7 @@ conference:
     authors: "**J Yin**, X Du"
     venue: "AIAA SciTech Forum"
     year: 2022
+    url: "https://doi.org/10.2514/6.2022-1100"
 
   - title: "Uncertainty quantification of physics-based label-free deep learning and probabilistic prediction of extreme events"
     authors: "H Li, **J Yin**, X Du"
