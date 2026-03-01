@@ -19,6 +19,7 @@ permalink: /people/
     </div>
     <h4>{{ person.name }}</h4>
     <p>PhD Student</p>
+    {% if person.coadvisor %}<span class="coadvisor-badge">w/ {{ person.coadvisor }}</span>{% endif %}
   </div>
   {% endfor %}
 </div>
@@ -38,6 +39,7 @@ permalink: /people/
     </div>
     <h4>{{ person.name }}</h4>
     <p>Master's Student</p>
+    {% if person.coadvisor %}<span class="coadvisor-badge">w/ {{ person.coadvisor }}</span>{% endif %}
   </div>
   {% endfor %}
 </div>
