@@ -26,6 +26,37 @@
     window.addEventListener('scroll', function() {
       document.querySelector('.main-nav').classList.toggle('scrolled', window.scrollY > 10);
     });
+
+    // Hero carousel
+    (function() {
+      var slides = document.querySelectorAll('.hero-slide');
+      var dots = document.querySelectorAll('.hero-dot');
+      if (!slides.length) return;
+      var current = 0;
+      var interval;
+
+      function goTo(n) {
+        slides[current].classList.remove('active');
+        dots[current].classList.remove('active');
+        current = (n + slides.length) % slides.length;
+        slides[current].classList.add('active');
+        dots[current].classList.add('active');
+      }
+
+      function next() { goTo(current + 1); }
+
+      function startAuto() { interval = setInterval(next, 5000); }
+      function resetAuto() { clearInterval(interval); startAuto(); }
+
+      dots.forEach(function(dot) {
+        dot.addEventListener('click', function() {
+          goTo(parseInt(this.dataset.slide));
+          resetAuto();
+        });
+      });
+
+      startAuto();
+    })();
   </script>
 </body>
 </html>
