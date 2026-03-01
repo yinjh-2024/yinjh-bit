@@ -6,7 +6,7 @@ permalink: /publications/
 
 <h1 class="section-heading">Publications</h1>
 
-<p class="team-group-label">Refereed Journal</p>
+<h2 class="section-heading">Refereed Journal Papers</h2>
 <ul class="pub-list">
   {% for pub in site.data.publications.journal %}
   <li class="pub-item">
@@ -17,7 +17,7 @@ permalink: /publications/
   {% endfor %}
 </ul>
 
-<p class="team-group-label" style="margin-top: 2.5rem;">Refereed Conference Paper</p>
+<h2 class="section-heading" style="margin-top: 3rem;">Refereed Conference Papers</h2>
 <ul class="pub-list">
   {% for pub in site.data.publications.conference %}
   <li class="pub-item">
@@ -28,7 +28,7 @@ permalink: /publications/
   {% endfor %}
 </ul>
 
-<p class="team-group-label" style="margin-top: 2.5rem;">Thesis</p>
+<h2 class="section-heading" style="margin-top: 3rem;">Thesis</h2>
 <ul class="pub-list">
   {% for pub in site.data.publications.thesis %}
   <li class="pub-item">
@@ -39,7 +39,7 @@ permalink: /publications/
   {% endfor %}
 </ul>
 
-<p class="team-group-label" style="margin-top: 2.5rem;">Selected Oral Presentations</p>
+<h2 class="section-heading" style="margin-top: 3rem;">Selected Oral Presentations</h2>
 <ul class="pub-list">
   {% for talk in site.data.publications.talks %}
   <li class="pub-item">
@@ -49,7 +49,7 @@ permalink: /publications/
   {% endfor %}
 </ul>
 
-<p class="team-group-label" style="margin-top: 2.5rem;">Preprint</p>
+<h2 class="section-heading" style="margin-top: 3rem;">Preprint</h2>
 <ul class="pub-list">
   {% for pub in site.data.publications.preprint %}
   <li class="pub-item">
