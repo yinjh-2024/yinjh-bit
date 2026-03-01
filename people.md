@@ -24,8 +24,7 @@ permalink: /people/
   {% endfor %}
 </div>
 
-<hr class="team-divider"/>
-
+<div class="section-band">
 <p class="team-group-label">Master's Students</p>
 <div class="team-grid">
   {% for person in site.data.people.masters %}
@@ -43,10 +42,9 @@ permalink: /people/
   </div>
   {% endfor %}
 </div>
+</div>
 
-<hr class="team-divider"/>
-
-<p class="team-group-label">Undergraduate Students</p>
+<p class="team-group-label" style="margin-top:2.5rem">Undergraduate Students</p>
 <div class="team-grid">
   {% for person in site.data.people.undergrad %}
   <div class="team-card">
@@ -63,8 +61,7 @@ permalink: /people/
   {% endfor %}
 </div>
 
-<hr class="team-divider"/>
-
+<div class="section-band" style="margin-top:2.5rem">
 <p class="team-group-label">Alumni</p>
 <div class="team-grid">
   {% for person in site.data.people.alumni %}
@@ -77,14 +74,13 @@ permalink: /people/
       {% endif %}
     </div>
     <h4>{{ person.name }}</h4>
-    <p>{{ person.degree }} &middot; Now at {{ person.now }}</p>
+    <p>{{ person.degree }}</p>
   </div>
   {% endfor %}
 </div>
+</div>
 
-<hr class="team-divider"/>
-
-<p class="team-group-label">Lab Life</p>
+<p class="team-group-label" style="margin-top:2.5rem">Lab Life</p>
 <div class="gallery-grid">
   <div class="gallery-item">Photo Placeholder</div>
   <div class="gallery-item">Photo Placeholder</div>
