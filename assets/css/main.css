@@ -57,6 +57,9 @@ nav {
   font-weight: 700;
   border-bottom: 2px solid var(--blue);
 }
+nav.scrolled {
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+}
 
 /* ── PAGE ── */
 .page { padding: 64px 2rem 80px; }
