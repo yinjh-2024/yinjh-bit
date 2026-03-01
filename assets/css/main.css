@@ -252,6 +252,8 @@ body {
 .pub-list { list-style: none; }
 .pub-item { padding: 1rem 0; border-bottom: 1px solid var(--border); font-size: 0.88rem; }
 .pub-title { font-weight: 600; color: var(--navy); margin-bottom: 0.2rem; }
+.pub-title a { color: var(--navy); text-decoration: none; border-bottom: 1px solid transparent; transition: border-color 0.2s; }
+.pub-title a:hover { border-bottom-color: var(--blue); color: var(--blue); }
 .pub-authors { color: #666; }
 .pub-venue { color: var(--blue); font-style: italic; }
 .pub-year { font-weight: 600; }

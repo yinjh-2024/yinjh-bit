@@ -8,7 +8,7 @@ permalink: /publications/
 <ul class="pub-list">
   {% for pub in site.data.publications.journal %}
   <li class="pub-item">
-    <div class="pub-title">{{ pub.title }}</div>
+    <div class="pub-title">{% if pub.url %}<a href="{{ pub.url }}" target="_blank" rel="noopener">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}</div>
     <div class="pub-authors">{{ pub.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}</div>
     <div><span class="pub-venue">{{ pub.venue }}</span> &middot; <span class="pub-year">{{ pub.year }}</span></div>
   </li>
@@ -19,7 +19,7 @@ permalink: /publications/
 <ul class="pub-list">
   {% for pub in site.data.publications.conference %}
   <li class="pub-item">
-    <div class="pub-title">{{ pub.title }}</div>
+    <div class="pub-title">{% if pub.url %}<a href="{{ pub.url }}" target="_blank" rel="noopener">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}</div>
     <div class="pub-authors">{{ pub.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}</div>
     <div><span class="pub-venue">{{ pub.venue }}</span> &middot; <span class="pub-year">{{ pub.year }}</span></div>
   </li>
