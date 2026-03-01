@@ -4,8 +4,6 @@ title: Publications
 permalink: /publications/
 ---
 
-<h1 class="section-heading">Publications</h1>
-
 <h2 class="section-heading">Refereed Journal Papers</h2>
 <ul class="pub-list">
   {% for pub in site.data.publications.journal %}
