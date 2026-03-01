@@ -33,7 +33,7 @@ permalink: /contact/
   </div>
 </div>
 
-<p class="team-group-label" style="margin-top: 2.5rem;">Join Us</p>
+<h2 class="section-heading" style="margin-top: 3rem;">Join Us</h2>
 <div class="join-content">
   <p>
     We are always looking for motivated students and researchers to join our group.
