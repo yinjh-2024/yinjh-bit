@@ -3,6 +3,7 @@ layout: default
 title: About
 ---
 
+<div class="hero">
 <div class="about-grid">
   <div class="profile-photo"><img src="{{ '/assets/images/JianhuaYin.png' | relative_url }}" alt="Prof. Jianhua Yin"/></div>
   <div class="about-bio">
@@ -21,6 +22,7 @@ title: About
     </p>
     <a href="{{ '/assets/documents/personal_infor.pdf' | relative_url }}" class="btn">Download CV</a>
   </div>
+</div>
 </div>
 
 <div class="news-block">

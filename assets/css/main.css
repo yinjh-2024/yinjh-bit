@@ -118,6 +118,21 @@ nav.scrolled {
 }
 .btn:hover { background: var(--blue); }
 
+/* ── HERO ── */
+.hero {
+  background: var(--navy);
+  margin: -64px -2rem 0;
+  padding: 64px 2rem 80px;
+}
+.hero .about-bio h2 { color: var(--white); }
+.hero .about-bio .title { color: rgba(255,255,255,0.75); }
+.hero .about-bio p { color: rgba(255,255,255,0.85); }
+.hero .btn {
+  background: var(--blue);
+  color: var(--white);
+}
+.hero .btn:hover { background: #357abd; }
+
 .news-block { margin-top: 2.5rem; padding-top: 2rem; border-top: 1px solid var(--border); }
 .news-block h3 {
   font-size: 0.9rem;
