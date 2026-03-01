@@ -37,6 +37,7 @@ journal:
     authors: "**J Yin**, Z Hu, X Du"
     venue: "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part B"
     year: 2024
+    url: "https://asmedigitalcollection.asme.org/risk/article-abstract/10/3/031103/1199762/Uncertainty-Quantification-With-Mixed-Data-by"
 
   - title: "Distributed model predictive control for heterogeneous platoon with leading human-driven vehicle acceleration prediction"
     authors: "J Yang, D Chu, **J Yin**, D Pi, J Wang, L Lu"
