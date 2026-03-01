@@ -19,6 +19,7 @@ journal:
     authors: "FF Xiong, B Wang, C Li, **J Yin**, H Wang"
     venue: "Aerospace Science and Technology"
     year: 2025
+    url: "https://www.sciencedirect.com/science/article/abs/pii/S1270963825005541"
 
   - title: "Double deep q-networks based game-theoretic equilibrium control of automated vehicles at autonomous intersection"
     authors: "H Hu, D Chu, **J Yin**, L Lu"
