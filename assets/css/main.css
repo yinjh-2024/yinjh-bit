@@ -15,7 +15,7 @@ body {
   font-family: 'Inter', sans-serif;
   color: var(--text);
   font-size: 15px;
-  line-height: 1.7;
+  line-height: 1.8;
   background: var(--white);
 }
 
@@ -63,7 +63,7 @@ nav {
 .container { max-width: 960px; margin: 0 auto; }
 
 .section-heading {
-  font-size: 1.55rem;
+  font-size: 2rem;
   font-weight: 700;
   color: var(--navy);
   margin-bottom: 2rem;
@@ -163,7 +163,7 @@ nav {
 .team-group-label {
   font-size: 0.9rem;
   font-weight: 700;
-  color: #888;
+  color: var(--navy);
   text-transform: uppercase;
   letter-spacing: 0.05em;
   margin-bottom: 1.2rem;
@@ -189,8 +189,8 @@ nav {
   font-size: 0.75rem;
 }
 .team-card h4 { font-size: 0.88rem; font-weight: 600; color: var(--navy); }
-.team-card p { font-size: 0.78rem; color: #888; }
-.team-divider { border: none; border-top: 1px solid var(--border); margin: 2rem 0; }
+.team-card p { font-size: 0.78rem; color: #666; }
+.team-divider { border: none; border-top: 1px solid var(--border); margin: 2.5rem 0; }
 
 /* ── GALLERY ── */
 .gallery-grid {
